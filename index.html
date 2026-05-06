@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do App</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-blue-500 to-indigo-700 min-h-screen flex items-center justify-center">
+
+<div class="bg-white w-full max-w-xl rounded-2xl shadow-xl p-6">
+
+  <h2 class="text-2xl font-bold text-center mb-4">To Do List</h2>
+
+  <!-- PROFILE -->
+  <div class="grid grid-cols-2 gap-2 mb-3">
+    <input id="name" type="text" placeholder="Nama"
+      class="border p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400">
+    <input id="job" type="text" placeholder="Jabatan"
+      class="border p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400">
+  </div>
+
+  <!-- TIME -->
+  <p id="time" class="text-center text-gray-500 mb-4"></p>
+
+  <!-- INPUT -->
+  <textarea id="taskInput" placeholder="Tulis tugas..."
+    class="w-full border p-3 rounded-lg mb-2 focus:ring-2 focus:ring-blue-400"></textarea>
+
+  <div class="flex gap-2 mb-3">
+    <select id="priority"
+      class="flex-1 border p-2 rounded-lg">
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high">High</option>
+    </select>
+
+    <button onclick="addTask()"
+      class="bg-blue-500 text-white px-4 rounded-lg hover:bg-blue-600">
+      Submit
+    </button>
+  </div>
+
+  <!-- LIST -->
+  <div class="grid grid-cols-2 gap-4">
+
+    <!-- TODO -->
+    <div>
+      <h3 class="font-semibold mb-2 text-blue-600">To Do</h3>
+      <div id="todo" class="space-y-2"></div>
+    </div>
+
+    <!-- DONE -->
+    <div>
+      <h3 class="font-semibold mb-2 text-green-600">Done</h3>
+      <div id="done" class="space-y-2"></div>
+    </div>
+
+  </div>
+
+  <button onclick="deleteAll()"
+    class="mt-4 w-full bg-red-500 text-white py-2 rounded-lg hover:bg-red-600">
+    Delete All
+  </button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
